@@ -1,5 +1,13 @@
 # ORA.studio
 
+> Marketing site for **ORA.studio**, a documentary photography brand (events, business and weddings) run by my wife. Live at **[orastudio.art](https://orastudio.art)**.
+
+A static [Astro](https://astro.build) site with design tokens, a light/dark theme, a CSS-only filterable gallery with lightbox, Netlify Forms, a cookie banner with Google Consent Mode v2, SEO and JSON-LD. Built with Claude Code under a written brand system (`CLAUDE.md`, a brand-guardian agent and an audit command).
+
+*Polish documentation below.*
+
+---
+
 Strona marki fotograficznej **ORA.studio** (domena [`orastudio.art`](https://orastudio.art)) — skondensowany reportaż dokumentalny w dwóch ścieżkach: **Wydarzenia / Biznes** oraz **Śluby**. Statyczna witryna wizytówka: oferta, portfolio, kontakt z formularzami.
 
 ## Technologie
